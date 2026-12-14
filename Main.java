@@ -12,6 +12,8 @@ public class Main {
     static Scanner scanner = new Scanner(System.in);
 
     public static void main(String[] args) {
+        System.out.println("txt File is here: "+ new File(fileName).getAbsolutePath());
+
         String prompt = """
             Choose one option:
             1. Show all students
